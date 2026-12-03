@@ -7,4 +7,8 @@ arr1.pop()//it removes the last element of array
 arr1.unshift(4) //it add element in the starting of array
 arr1.unshift(2) 
 arr1.shift()//it remove the element form the starting of array
+arr1.shift()
+arr1.shift()
+arr1.shift()
+arr1.shift()
 console.log(arr1);
