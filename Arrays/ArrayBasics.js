@@ -16,5 +16,8 @@ let mv=["Ironman","Thor","Spiderman"]
 let dc=["Superman ","BlackAdam","Aquamen"]
 // mv.push(dc);
 // console.log(mv[3][1]);
-let mix =mv.concat(dc)
+// let mix =mv.concat(dc)
+// console.log(mix);
+let mix=[...mv,...dc]
 console.log(mix);
+
