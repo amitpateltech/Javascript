@@ -23,6 +23,9 @@ let arr1=['hello',1,2]
 let arr=[1,2,[1,23],2,[3,4],3]
 let final=arr.flat(1);
 //console.log(final);
-console.log(Array.from("Amir"));
+// console.log(Array.from("Amit"));
+// console.log(Array.from({name:"Amit"}));
+console.log(Array.isArray([1,2,3]));
+
 
 
